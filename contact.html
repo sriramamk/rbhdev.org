@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Partner with RBHDEV. Reach the brothers for consulting, speaking, or collaboration.">
+    <title>Contact | RBHDEV</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Source+Code+Pro:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body data-page="contact">
+    <header class="site-header">
+        <div class="logo">RBHDEV<span>.ORG</span></div>
+        <nav class="primary-nav" aria-label="Primary navigation">
+            <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu">☰</button>
+            <ul id="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html" class="cta-link active">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-hero" aria-labelledby="contact-title">
+            <div>
+                <p class="eyebrow">Let's collaborate</p>
+                <h1 id="contact-title">Bring your wildest brief.</h1>
+                <p class="subtitle">We love challenges that mix hardware, strategy, community, and creativity. Tell us what you’re dreaming about.</p>
+            </div>
+        </section>
+
+        <section class="contact-grid">
+            <article>
+                <h2>Drop us a line</h2>
+                <form class="contact-form" data-form="contact">
+                    <label for="name">Name</label>
+                    <input id="name" name="name" type="text" placeholder="Your name" required>
+
+                    <label for="email">Email</label>
+                    <input id="email" name="email" type="email" placeholder="you@email.com" required>
+
+                    <label for="topic">Project focus</label>
+                    <select id="topic" name="topic" required>
+                        <option value="" disabled selected>Select one</option>
+                        <option>Network Resilience</option>
+                        <option>Hardware & IoT</option>
+                        <option>Learning & Training</option>
+                        <option>Creative Strategy</option>
+                        <option>Investment Insights</option>
+                    </select>
+
+                    <label for="message">Tell us more</label>
+                    <textarea id="message" name="message" rows="5" placeholder="What's the dream?" required></textarea>
+
+                    <button type="submit" class="btn primary">Send message</button>
+                    <p class="form-response" data-response></p>
+                </form>
+            </article>
+            <article class="contact-info">
+                <h2>Signal boosters</h2>
+                <p>We reply within 48 hours. For urgent briefs, call our studio hotline.</p>
+                <ul>
+                    <li><strong>Email:</strong> <a href="mailto:team@rbhdev.org">team@rbhdev.org</a></li>
+                    <li><strong>Studio:</strong> Hyderabad & remote-first</li>
+                    <li><strong>Hotline:</strong> +91 98765 43210</li>
+                </ul>
+                <div class="social-links">
+                    <a href="https://www.linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+                    <a href="https://twitter.com" target="_blank" rel="noopener">Twitter</a>
+                    <a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>© <span id="year"></span> RBHDEV.ORG — Built on family, curiosity, and courage.</p>
+        <div class="footer-links">
+            <a href="mailto:team@rbhdev.org">team@rbhdev.org</a>
+            <a href="https://www.linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://github.com" target="_blank" rel="noopener">GitHub</a>
+        </div>
+    </footer>
+
+    <script src="assets/js/logger.js" defer></script>
+    <script src="assets/js/main.js" defer></script>
+</body>
+</html>

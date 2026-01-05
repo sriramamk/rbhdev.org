@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>RBHDEV | Admin Logs</title>
+    <link rel="stylesheet" href="../assets/css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Source+Code+Pro:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body data-page="admin">
+    <main class="admin-wrapper">
+        <section class="admin-panel" aria-live="polite">
+            <h1>Visitor Intelligence Console</h1>
+            <p class="eyebrow">Security clearance required</p>
+            <div class="auth-panel">
+                <label for="admin-pass">Enter passphrase</label>
+                <input type="password" id="admin-pass" autocomplete="current-password" placeholder="••••••">
+                <button class="btn neon" id="admin-login">Unlock</button>
+                <p class="form-response" id="admin-response" role="alert"></p>
+            </div>
+            <div class="logs" data-locked>
+                <header>
+                    <h2>Live visitor feed</h2>
+                    <div class="log-actions">
+                        <button class="btn ghost" id="refresh-logs">Refresh</button>
+                        <button class="btn primary" id="export-logs">Export JSON</button>
+                    </div>
+                </header>
+                <div class="log-table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Timestamp</th>
+                                <th>IP / Geo</th>
+                                <th>Page</th>
+                                <th>User Agent</th>
+                                <th>Session (s)</th>
+                                <th>Referrer</th>
+                            </tr>
+                        </thead>
+                        <tbody id="log-body">
+                            <tr>
+                                <td colspan="6">Enter the passphrase to view telemetry.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="../assets/js/logger.js"></script>
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>
